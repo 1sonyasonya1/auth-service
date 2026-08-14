@@ -1,0 +1,29 @@
+{
+  "Next.js Page (Server + Metadata)": {
+    "prefix": "pncs",
+    "body": [
+      "import type { Metadata } from \"next\";",
+      "",
+      "export const metadata: Metadata = {",
+      "\ttitle: '${1}',",
+      "\tdescription: '${2}'",
+      "}",
+      "",
+      "export default function ${3:Page}() {",
+      "\treturn <div>$0</div>",
+      "}"
+    ],
+    "description": "Next.js App Router page with metadata"
+  },
+  "Next.js Page (Client)": {
+    "prefix": "pncc",
+    "body": [
+      "'use client'",
+      "",
+      "export default function ${1:Page}() {",
+      "\treturn <div>$0</div>",
+      "}"
+    ],
+    "description": "Next.js App Router client page"
+  }
+}
